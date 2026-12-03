@@ -9,3 +9,8 @@ t.txt
 .venv/
 __pycache__/
 .pytest_cache/
+.coverage
+.coverage.*
+coverage_html/
+celerybeat-schedule*
+*.log
